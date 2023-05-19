@@ -1,0 +1,34 @@
+Welcome to the architecture-samples wiki!
+
+This month I will turn 66 years old.  You could consider me to be a dinosaur.  My first programming classes were done on a 
+university IBM 360 or 370 series machines, with punch cards.  Access to terminals came much later for the students. 
+
+My first programming project at home was to write an assembler development system on a MOS KIM-1.
+
+I ended up having two audio cassettes, reading source from one tape, and writing to another, with relay control.
+
+Coded the whole mess byte by byte in hex at the teletype, single stepping as I went. lol.
+
+Not clearing the ram to zeros before I started was a mistake, as well  as not saving many scraps of paper with notes about 
+source code.  
+
+I joined the Navy for a few years, and was a computer operator on an aircraft carrier (CVN-69).
+
+The computer I operated wrote to and read from flight recorders for S3A Viking ASW planes.
+ w
+(ASW is Anti Submarine Warfare.  They fly around dropping microphones in the water to listen to mostly Russian subs).
+
+While my job was not strictly programming I ended up writing some Fortran code on the embedded Nova 820.
+
+But the biggest thing was when the cassette drive that loaded the novas (yes 2 of them) broke and there was no spare. 
+
+(made in China -- kind of a disparaging remark back then)
+
+But NOW -- my latest computer is a shiny RISC-V SBC from China, with the IP for the processor core being made by SiFive,
+and manufactured by company named Star Five.   RISC-V  is an ISA originally developed at UC Berkly around 2010.  Is now 
+a teenager lol. 
+
+I am an individual member of the Risc-V foundation,  though I am essentially retired from an injury in the Navy which now
+gives me a disability income. 
+
+
