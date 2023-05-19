@@ -29,6 +29,7 @@ and manufactured by company named Star Five.   RISC-V  is an ISA originally deve
 a teenager lol. 
 
 I am an individual member of the Risc-V foundation,  though I am essentially retired from an injury in the Navy which now
-gives me a disability income. 
-
+gives me a disability income.
+The only actual programming and sysadmin job I had was for a non-profit in Houston TX where I set up a database to keep 
+track of statistics (student scores and hours) for the agency which taught adult literacy and ESL. 
 
