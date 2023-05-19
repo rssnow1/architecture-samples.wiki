@@ -15,7 +15,7 @@ source code.
 I joined the Navy for a few years, and was a computer operator on an aircraft carrier (CVN-69).
 
 The computer I operated wrote to and read from flight recorders for S3A Viking ASW planes.
- w
+ 
 (ASW is Anti Submarine Warfare.  They fly around dropping microphones in the water to listen to mostly Russian subs).
 
 While my job was not strictly programming I ended up writing some Fortran code on the embedded Nova 820.
