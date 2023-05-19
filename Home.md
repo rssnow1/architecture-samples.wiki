@@ -24,6 +24,12 @@ But the biggest thing was when the cassette drive that loaded the novas (yes 2 o
 
 (made in China -- kind of a disparaging remark back then)
 
+I wrote a bootloader system to transfer a memory image over parallel port from one nova with a hard drive to the one
+that had only the cassette drive before.  Got a letter of commendation, which I am trying to request from national 
+archives, since my original burned in a house fire. 
+
+
+
 But NOW -- my latest computer is a shiny RISC-V SBC from China, with the IP for the processor core being made by SiFive,
 and manufactured by company named Star Five.   RISC-V  is an ISA originally developed at UC Berkly around 2010.  Is now 
 a teenager lol. 
