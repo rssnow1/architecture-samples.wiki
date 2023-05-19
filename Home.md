@@ -33,3 +33,14 @@ gives me a disability income.
 The only actual programming and sysadmin job I had was for a non-profit in Houston TX where I set up a database to keep 
 track of statistics (student scores and hours) for the agency which taught adult literacy and ESL. 
 
+The system was done on a Vaxstation 3100 from DEC, and the vax line is not being sold anymore as DEC ceased to exist. 
+
+VAX/VMS was the name of the os, and VMS has been migrated to X86 systems. 
+
+But you can sometimes pick up used VAX on Ebay.  I also had  bought an Alpha server ES40 on ebay.  I believe its still
+being stored in a trailer home in Texas. 
+
+Huge and heavy piece of aluminum.  but now 64 bit code in a similar risc style is done on a $100 RISC-V chip.
+
+
+
